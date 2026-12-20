@@ -78,6 +78,12 @@
     "verification": { "status": "target", "en": "Catalog presence is not AuroraView host acceptance.", "zh": "目录收录不代表 AuroraView 宿主验收通过。" }
   },
   "integrations": {
+    "3dsmax": {
+      "repository": "https://github.com/try-auroraview/auroraview-3dsmax",
+      "native": { "status": "source", "en": "3ds Max host adapter source is available with native Qt ownership, shortcuts, and UI-thread dispatch; version-specific host acceptance remains open.", "zh": "已有 3ds Max 宿主适配源码，涵盖原生 Qt 所有权、快捷键与主线程调度；具体版本的真实宿主验收仍待完成。" },
+      "example": { "status": "source", "en": "Use the adapter repository for installation and activation instructions; a live-host result is not recorded here.", "zh": "按适配器仓库查看安装与激活说明；这里尚未记录真实宿主运行结果。" },
+      "verification": { "status": "source", "en": "Adapter source is available; real-host scene readback and lifecycle acceptance are not assessed in this review.", "zh": "已有适配器源码；本轮尚未评估真实宿主场景回读与生命周期验收。" }
+    },
     "maya": {
       "repository": "https://github.com/try-auroraview/auroraview-maya",
       "native": { "status": "preview", "en": "Partial Outliner GUI evidence at f1231286 shows Vue pixels in Maya 2026's native right dock. Float/redock, resize, native close, DPI and the remaining input matrix are pending.", "zh": "Outliner 的 f1231286 部分 GUI 凭据记录了 Maya 2026 原生右侧停靠区中的 Vue 像素。浮动/重新停靠、窗口调整大小、原生关闭、DPI 与剩余输入矩阵仍待验收。" },
